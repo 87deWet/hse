@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HSE Management System</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- SIDEBAR -->
+  <div id="sidebar">
+    <div class="brand-block">
+      <div class="brand-icon" id="brand-icon">HS</div>
+      <div style="min-width:0">
+        <div class="brand-name" id="brand-name">HSE System</div>
+        <div class="brand-sub"  id="brand-sub">Management System</div>
+      </div>
+    </div>
+    <div id="nav-scroll"></div>
+    <div class="sidebar-foot">
+      <a href="#" onclick="backupData();return false;">&#128190; Backup</a>
+      &nbsp;&middot;&nbsp;
+      <a href="#" onclick="triggerRestore();return false;">&#8635; Restore</a>
+      <input type="file" id="restore-input" accept=".json" style="display:none" onchange="restoreData(this)">
+      <span id="brand-footer">Developed by M de Wet</span>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div id="main">
+    <div id="topbar">
+      <div class="topbar-title" id="topbar-title">Dashboard</div>
+      <div class="topbar-right" id="topbar-right"></div>
+    </div>
+    <div id="canvas"></div>
+  </div>
+
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <div class="toast-dot"></div>
+  <span id="toast-msg"></span>
+</div>
+
+<!-- SCRIPTS — load order matters -->
+<script src="js/core.js"></script>
+<script src="js/letterhead.js"></script>
+<script src="js/setup.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/modules2.js"></script>
+<script src="js/reports.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/report-style.js"></script>
+
+</body>
+</html>
